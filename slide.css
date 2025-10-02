@@ -1,0 +1,21 @@
+#parent{
+    width: 60%;
+    height: 20rem;
+    border: 2px solid black;
+    margin: 2rem auto;
+    animation: slideshow 18s infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url("shape.jpeg");
+        transform: translateX(0%);
+        opacity: 1;
+    }
+
+    25%{
+        transform: translateX(100%);
+    }
+}
